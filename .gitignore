@@ -1,0 +1,11 @@
+*.tmp
+*.bak
+~$*
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
